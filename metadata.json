@@ -1,0 +1,8 @@
+{
+  "name": "Project AEGIS",
+  "description": "Advanced Electronic Guardian & Intelligent System (AEGIS) - Jarvis-inspired personal AI utility. Features kinetic globe indicators, local key routing, automation script generators, and dual-tier memory matrix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
